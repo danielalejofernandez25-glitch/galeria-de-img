@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    margin: 20px 0;
+}
+
+.imagen-centrada {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.imagen-centrada img {
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria .item img {
+    width: 200px;       
+    height: 150px;     
+    object-fit: cover; 
+    border-radius: 10px;
+}
